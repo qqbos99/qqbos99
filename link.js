@@ -1,9 +1,9 @@
 document.getElementById('yourform').submit();
-function livechat() {window.open("https://secure.livechatenterprise.com/licence/13374150/v2/open_chat.cgi?group=125&unique_groups=1");}
-function link() {location.replace("https://qqbos99j7.com/");}
-function link2() {location.replace("https://qqbos99j7.com/");}
-function link3() {window.open("https://qqbos99j7.com/");}
-function linkps() {location.replace("https://qqbos99j7.com/");}
+function livechat() {window.open("google.com");}
+function link() {location.replace("https://google.com/");}
+function link2() {location.replace("https://google.com/");}
+function link3() {window.open("https://google.com/");}
+function linkps() {location.replace("https://google.com/");}
 
 
 
