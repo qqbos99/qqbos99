@@ -1,6 +1,6 @@
 var url = Array(
-  "https://qqbos99u9.com/",
-  "https://qqbos99u9.com/"
+  "https://google.com/",
+  "https://google.com/"
 );
 var rid = "";
 
